@@ -1,0 +1,62 @@
+{
+  "collection_commit": "009ad6868fb5024958a0f74dec243c51f4f2362a",
+  "config_hash": "6169b99e3e050b5ef0f880ee4188668175e3e070ecd26892e6863156a8f560d3",
+  "copied_files": {
+    "audit.json": "audit_at_collection_code.json",
+    "coding_export.json": "export.json",
+    "frozen_protocol.json": "frozen_protocol.json",
+    "intervention_manifest.json": "intervention_manifest.json",
+    "report.md": "report.md"
+  },
+  "counts": {
+    "events.jsonl.gz": 12540,
+    "interventions.csv": 0,
+    "memory_operations.csv": 3825,
+    "prediction_annotations.jsonl.gz": 3000,
+    "predictions.csv": 3000,
+    "processing_history.csv": 5800,
+    "question_banks.jsonl": 10,
+    "requests.jsonl.gz": 12541,
+    "runs.csv": 30,
+    "snapshot_manifests.jsonl": 115
+  },
+  "format": "dg-results-bundle/1",
+  "label": "main_v1",
+  "processing_history_reconstruction_mismatches": 0,
+  "protocol_hash": "d1d44cdd5c843d42205edbc81411d929b70c95a5d4f523317b29a14dd206f1ed",
+  "scrubbed_emails": 0,
+  "scrubbed_local_paths": 0,
+  "source": {
+    "attempts_by_status": {
+      "ok": {
+        "attempts": 12541,
+        "cost_nanousd": 6167451400
+      }
+    },
+    "backup_integrity_check": "ok",
+    "backup_row_counts_match": true,
+    "backup_sqlite_sha256": "416f73bfd8fe28362939197fb972ae85b8976d3d8b5a8f037805c414d75f1186",
+    "collection_commit": "009ad6868fb5024958a0f74dec243c51f4f2362a",
+    "collection_tree_dirty": false,
+    "export_code_dirty": false,
+    "export_commit": "16371a0ff6f82f01914e07a858d6cafef418920e",
+    "exporter": "scripts/build_bundles.py (dungeon_gourmet.analysis.bundle.build_bundle)",
+    "row_counts": {
+      "attempts": 12541,
+      "blobs": 42747,
+      "checkpoints": 115,
+      "ledger": 1,
+      "memory_versions": 1965,
+      "records": 28093,
+      "requests": 12541,
+      "runs": 3030,
+      "snapshots": 15703,
+      "tool_events": 12540
+    },
+    "source_sqlite_bytes": 1512267776,
+    "source_sqlite_sha256": "54d6d8b086e8914e5a1be04576204e3c8461497b1e911ab8dba8b1d98f3d0ef7",
+    "source_unchanged_after_backup": true
+  },
+  "study_kind": "main",
+  "synthetic": false
+}

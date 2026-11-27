@@ -1,0 +1,23 @@
+{
+  "adapter": "luna",
+  "agreement": "NA",
+  "automated_suggestions": null,
+  "categories": [
+    "episodic_log",
+    "general_rule",
+    "uncertainty",
+    "counterexample",
+    "revision",
+    "executable_representation",
+    "incorrect_knowledge"
+  ],
+  "coding_status": "not_applicable: no_nonempty_artifacts",
+  "created_at": "2026-11-26T22:00:37Z",
+  "empty_snapshots_excluded": 38,
+  "population_nonempty": 0,
+  "sample_size": 0,
+  "sample_size_requested": 12,
+  "study_kind": "main",
+  "synthetic": false,
+  "unit": "self_organized checkpoint workspace snapshot (deduplicated per run and memory version)"
+}

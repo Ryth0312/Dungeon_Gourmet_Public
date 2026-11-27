@@ -1,0 +1,11 @@
+# Keep LF everywhere so frozen source/config hashes are identical across platforms.
+* text=auto eol=lf
+*.png binary
+*.sqlite binary
+# Result bundles are checksummed byte for byte (SHA256SUMS): never normalize them.
+results/** -text
+
+# Exclude internal agent task prompts from submission archives (kept in git history).
+AGENTS.md export-ignore
+docs/FINAL_PAPER_REVIEW.md export-ignore
+docs/POST_MAIN_REVIEW_AND_PAPER_PLAN.md export-ignore

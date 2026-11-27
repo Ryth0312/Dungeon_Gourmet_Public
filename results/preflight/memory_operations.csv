@@ -1,0 +1,2 @@
+run_id,run_kind,seed,condition,event_id,seq,decision_index,logical_id,env_step,tool_name,op,ok,error_code,path,bytes,created,changed,file_count,total_bytes,truncated,returned_paths,memory_version_before,memory_version_after,synthetic
+preflight-eval-s9001,preflight,9001,self_organized,preflight-eval-s9001:e00000,5,0,preflight-eval-s9001/d0000/r0,4,files_list,list,True,,,0,,,,,False,0,6fcb7e4d4ae299620d3278a8c4d686b007e84bb4ad5b9277e83b6deb5eaa0c38,6fcb7e4d4ae299620d3278a8c4d686b007e84bb4ad5b9277e83b6deb5eaa0c38,False

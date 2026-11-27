@@ -1,0 +1,142 @@
+{
+  "checks": {
+    "branch_isolation": {
+      "details": {
+        "branches_checked": 360,
+        "prediction_records": 420,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "decision_isolation": {
+      "details": {
+        "continuation_requests": 554,
+        "requests_checked": 1574,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "environment_and_archive": {
+      "details": {
+        "archive_records_recomputed": 200,
+        "env_events_resimulated": 600,
+        "invalid_env_actions": 6,
+        "runs_resimulated": 6,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "hidden_state_canaries": {
+      "details": {
+        "agent_authored_occurrences": 0,
+        "archive_records_scanned": 200,
+        "canary_strings": 151,
+        "environment_texts_scanned": 606,
+        "payloads_scanned": 1574,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "history_budget": {
+      "details": {
+        "blocks_recounted": 31941,
+        "max_history_tokens_used": 3072,
+        "requests_checked": 1574,
+        "requests_with_truncated_history": 1281,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "instructions_and_tools": {
+      "details": {
+        "exploration_tool_schema_variants": 1,
+        "requests_checked": 1574,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "label_isolation": {
+      "details": {
+        "agent_authored_occurrences": 0,
+        "banks_checked": 2,
+        "evaluation_requests_checked": 881,
+        "prediction_results": 407,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "ledger": {
+      "details": {
+        "attempts_reconciled": 1574,
+        "reconciled_nanousd": 755243700,
+        "unknown_nanousd": 0,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "memory_permissions": {
+      "details": {
+        "events_checked": 1574,
+        "memory_version_changes": 200,
+        "violations": 0,
+        "workspace_checkpoints_compared": 6,
+        "workspace_runs_replayed": 122,
+        "workspace_snapshots_compared": 504
+      },
+      "ok": true
+    },
+    "prediction_records": {
+      "details": {
+        "branch_runs_checked": 420,
+        "final_records_rederived": 420,
+        "records_checked": 420,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "request_provenance": {
+      "details": {
+        "completed_requests": 1574,
+        "requests": 1574,
+        "tool_events": 1574,
+        "violations": 0
+      },
+      "ok": true
+    }
+  },
+  "informational": {
+    "code_regenerability": {
+      "banks": {
+        "101": {
+          "hash_verifies_under_current_generator": true,
+          "labels_rederived_equal": "30/30",
+          "regenerated_identically": true,
+          "texts_rerendered_equal": "30/30"
+        },
+        "202": {
+          "hash_verifies_under_current_generator": true,
+          "labels_rederived_equal": "30/30",
+          "regenerated_identically": true,
+          "texts_rerendered_equal": "30/30"
+        }
+      },
+      "banks_checked": 2,
+      "banks_regenerated_identically": 2,
+      "changed_code_hashes": [
+        "src/agent",
+        "src/analysis",
+        "src/env",
+        "src/evaluation",
+        "src/interventions",
+        "src/protocol.py"
+      ],
+      "code_hashes_match": false,
+      "generator_code_unchanged": false,
+      "informational": true,
+      "note": "collected with different generator code: stored banks are authoritative for every check; regeneration with the current code is informational only"
+    }
+  },
+  "ok": true,
+  "study_dir": "artifacts\\work\\pilot_r2",
+  "synthetic": false
+}

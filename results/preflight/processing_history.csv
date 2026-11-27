@@ -1,0 +1,5 @@
+run_id,seed,condition,decision_index,env_step,history_blocks_available,history_blocks_visible,oldest_visible_history_step,items_shown,components_with_ops,ops_shown,max_ops_on_component,components_with_repeated_op,ops_outside_history,items_with_ops_outside_history,oldest_shown_op_age_steps,reconstruction_mismatches
+preflight-s9001-self_organized,9001,self_organized,0,0,0,0,,4,0,0,0,0,0,0,,0
+preflight-s9001-self_organized,9001,self_organized,1,1,1,1,0,4,0,0,0,0,0,0,,0
+preflight-s9001-self_organized,9001,self_organized,2,2,2,2,0,4,0,0,0,0,0,0,,0
+preflight-s9001-self_organized,9001,self_organized,3,3,3,3,0,4,0,0,0,0,0,0,,0

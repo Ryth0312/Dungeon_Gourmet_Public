@@ -1,0 +1,15 @@
+# Offline development smoke configuration (mock adapter only).
+# Small horizon so the full pipeline runs in seconds. Not a protocol.
+study:
+  protocol_version: dg-v1-draft
+  conditions: [self_organized, raw_archive, no_memory]
+  pilot_seeds: [7]
+  main_seeds: [8, 9]
+  validation_seeds: [9001]
+  main_horizon: 12
+  checkpoints: [6, 12]
+  primary_checkpoint: 12
+  pilot_horizon: 12
+  pilot_checkpoints: [6, 12]
+limits:
+  concurrent_trajectories: 4

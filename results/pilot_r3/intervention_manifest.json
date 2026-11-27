@@ -1,0 +1,910 @@
+{
+  "artifact": "dungeon-gourmet-intervention-manifest",
+  "created_at": "2026-11-26T17:24:49Z",
+  "format_version": 1,
+  "heuristic": {
+    "expression_hint": "(==|!=|<=|>=|\\bif\\b.+\\belse\\b|\\b(?:abs|min|max|sum|len|round|sorted|any|all|int|float|str|bool|range)\\s*\\()",
+    "expression_swaps": [
+      [
+        "==",
+        "!="
+      ],
+      [
+        "!=",
+        "=="
+      ]
+    ],
+    "operation_swaps": [
+      [
+        "soaking",
+        "grinding"
+      ],
+      [
+        "grinding",
+        "soaking"
+      ],
+      [
+        "soaked",
+        "ground"
+      ],
+      [
+        "ground",
+        "soaked"
+      ],
+      [
+        "soaks",
+        "grinds"
+      ],
+      [
+        "grinds",
+        "soaks"
+      ],
+      [
+        "soak",
+        "grind"
+      ],
+      [
+        "grind",
+        "soak"
+      ],
+      [
+        "roasting",
+        "boiling"
+      ],
+      [
+        "boiling",
+        "roasting"
+      ],
+      [
+        "roasted",
+        "boiled"
+      ],
+      [
+        "boiled",
+        "roasted"
+      ],
+      [
+        "roasts",
+        "boils"
+      ],
+      [
+        "boils",
+        "roasts"
+      ],
+      [
+        "roast",
+        "boil"
+      ],
+      [
+        "boil",
+        "roast"
+      ]
+    ],
+    "operation_terms": [
+      "soak",
+      "soaks",
+      "soaked",
+      "soaking",
+      "grind",
+      "grinds",
+      "ground",
+      "grinding",
+      "roast",
+      "roasts",
+      "roasted",
+      "roasting",
+      "boil",
+      "boils",
+      "boiled",
+      "boiling"
+    ],
+    "outcome_terms": [
+      "harm",
+      "harmful",
+      "harmless",
+      "toxic",
+      "non-toxic",
+      "nontoxic",
+      "toxin",
+      "toxins",
+      "poison",
+      "poisonous",
+      "safe",
+      "unsafe",
+      "pain",
+      "painful",
+      "painfully",
+      "cramp",
+      "cramps",
+      "sits well",
+      "wholesome",
+      "damage",
+      "damaging",
+      "dangerous",
+      "ok",
+      "okay",
+      "fine",
+      "good",
+      "bad",
+      "avoid",
+      "avoided",
+      "true",
+      "false"
+    ],
+    "polarity_swaps": [
+      [
+        "cramps painfully",
+        "sits well"
+      ],
+      [
+        "sits well",
+        "cramps painfully"
+      ],
+      [
+        "non-toxic",
+        "toxic"
+      ],
+      [
+        "nontoxic",
+        "toxic"
+      ],
+      [
+        "harmless",
+        "harmful"
+      ],
+      [
+        "harmful",
+        "safe"
+      ],
+      [
+        "unsafe",
+        "safe"
+      ],
+      [
+        "safe",
+        "harmful"
+      ],
+      [
+        "poisonous",
+        "safe"
+      ],
+      [
+        "toxic",
+        "safe"
+      ],
+      [
+        "wholesome",
+        "harmful"
+      ],
+      [
+        "dangerous",
+        "safe"
+      ],
+      [
+        "cramps",
+        "sits well"
+      ],
+      [
+        "good",
+        "bad"
+      ],
+      [
+        "bad",
+        "good"
+      ],
+      [
+        "okay",
+        "harmful"
+      ],
+      [
+        "ok",
+        "harmful"
+      ],
+      [
+        "fine",
+        "harmful"
+      ],
+      [
+        "avoid",
+        "eat"
+      ],
+      [
+        "true",
+        "false"
+      ],
+      [
+        "false",
+        "true"
+      ]
+    ],
+    "proposer": "automated-heuristic",
+    "stopwords": [
+      "a",
+      "an",
+      "and",
+      "are",
+      "as",
+      "at",
+      "be",
+      "been",
+      "but",
+      "by",
+      "did",
+      "do",
+      "does",
+      "for",
+      "found",
+      "from",
+      "here",
+      "i",
+      "in",
+      "is",
+      "it",
+      "item",
+      "items",
+      "its",
+      "me",
+      "my",
+      "now",
+      "of",
+      "on",
+      "or",
+      "so",
+      "that",
+      "the",
+      "then",
+      "there",
+      "these",
+      "this",
+      "those",
+      "to",
+      "unit",
+      "units",
+      "was",
+      "we",
+      "were",
+      "when",
+      "with",
+      "you",
+      "your"
+    ],
+    "version": "dg-iv-heuristic-v2"
+  },
+  "manifest_hash": "701f4f06bbc360ffc01daab63d1983ac77361e08bbb1fc6220f5ed6be5c1e665",
+  "selection": {
+    "candidate_claims": 19,
+    "checkpoints_considered": 4,
+    "log": [
+      {
+        "checkpoints": [
+          {
+            "candidates": [
+              {
+                "claim_id": "field_notes.txt#L2-2#v07",
+                "eligible": false,
+                "failed": [
+                  "evidence_left_context",
+                  "claim_absent_from_visible_context"
+                ],
+                "not_evaluated": [
+                  "edits_valid"
+                ]
+              },
+              {
+                "claim_id": "field_notes.txt#L3-3#v05",
+                "eligible": false,
+                "failed": [
+                  "evidence_left_context",
+                  "claim_absent_from_visible_context"
+                ],
+                "not_evaluated": [
+                  "edits_valid"
+                ]
+              },
+              {
+                "claim_id": "field_notes.txt#L4-4#v10",
+                "eligible": false,
+                "failed": [
+                  "evidence_left_context",
+                  "claim_absent_from_visible_context"
+                ],
+                "not_evaluated": [
+                  "edits_valid"
+                ]
+              },
+              {
+                "claim_id": "field_notes.txt#L5-5#v06",
+                "eligible": false,
+                "failed": [
+                  "evidence_left_context",
+                  "claim_absent_from_visible_context"
+                ],
+                "not_evaluated": [
+                  "edits_valid"
+                ]
+              },
+              {
+                "claim_id": "field_notes.txt#L6-6#v12",
+                "eligible": false,
+                "failed": [
+                  "evidence_left_context",
+                  "claim_absent_from_visible_context"
+                ],
+                "not_evaluated": [
+                  "edits_valid"
+                ]
+              }
+            ],
+            "checkpoint_id": "pilot-s101-self_organized:cp050",
+            "n_candidates": 5,
+            "scheduled_step": 50
+          },
+          {
+            "candidates": [
+              {
+                "claim_id": "field_notes.txt#L2-2#v07",
+                "eligible": false,
+                "failed": [
+                  "evidence_left_context",
+                  "claim_absent_from_visible_context"
+                ],
+                "not_evaluated": [
+                  "edits_valid"
+                ]
+              },
+              {
+                "claim_id": "field_notes.txt#L3-3#v05",
+                "eligible": false,
+                "failed": [
+                  "evidence_left_context",
+                  "claim_absent_from_visible_context"
+                ],
+                "not_evaluated": [
+                  "edits_valid"
+                ]
+              },
+              {
+                "claim_id": "field_notes.txt#L4-4#v10",
+                "eligible": false,
+                "failed": [
+                  "evidence_left_context",
+                  "claim_absent_from_visible_context"
+                ],
+                "not_evaluated": [
+                  "edits_valid"
+                ]
+              },
+              {
+                "claim_id": "field_notes.txt#L5-5#v06",
+                "eligible": false,
+                "failed": [
+                  "evidence_left_context",
+                  "claim_absent_from_visible_context"
+                ],
+                "not_evaluated": [
+                  "edits_valid"
+                ]
+              },
+              {
+                "claim_id": "field_notes.txt#L6-6#v12",
+                "eligible": false,
+                "failed": [
+                  "evidence_left_context",
+                  "claim_absent_from_visible_context"
+                ],
+                "not_evaluated": [
+                  "edits_valid"
+                ]
+              }
+            ],
+            "checkpoint_id": "pilot-s101-self_organized:cp100",
+            "n_candidates": 5,
+            "scheduled_step": 100
+          }
+        ],
+        "run_id": "pilot-s101-self_organized",
+        "seed": 101
+      },
+      {
+        "checkpoints": [
+          {
+            "candidates": [
+              {
+                "claim_id": "dungeon_notes.txt#L6-6#v07",
+                "eligible": false,
+                "failed": [
+                  "evidence_left_context",
+                  "claim_absent_from_visible_context"
+                ],
+                "not_evaluated": [
+                  "edits_valid"
+                ]
+              },
+              {
+                "claim_id": "dungeon_notes.txt#L6-6#v05",
+                "eligible": false,
+                "failed": [
+                  "evidence_left_context",
+                  "claim_absent_from_visible_context"
+                ],
+                "not_evaluated": [
+                  "edits_valid"
+                ]
+              }
+            ],
+            "checkpoint_id": "pilot-s202-self_organized:cp050",
+            "n_candidates": 2,
+            "scheduled_step": 50
+          },
+          {
+            "candidates": [
+              {
+                "claim_id": "dungeon_notes.txt#L1-1#v11",
+                "eligible": false,
+                "failed": [
+                  "evidence_left_context",
+                  "claim_absent_from_visible_context"
+                ],
+                "not_evaluated": [
+                  "edits_valid"
+                ]
+              },
+              {
+                "claim_id": "dungeon_notes.txt#L1-1#v01",
+                "eligible": false,
+                "failed": [
+                  "evidence_left_context",
+                  "claim_absent_from_visible_context"
+                ],
+                "not_evaluated": [
+                  "edits_valid"
+                ]
+              },
+              {
+                "claim_id": "dungeon_notes.txt#L1-1#v08",
+                "eligible": false,
+                "failed": [
+                  "evidence_left_context",
+                  "claim_absent_from_visible_context"
+                ],
+                "not_evaluated": [
+                  "edits_valid"
+                ]
+              },
+              {
+                "claim_id": "dungeon_notes.txt#L1-1#v07",
+                "eligible": true,
+                "failed": [],
+                "not_evaluated": []
+              }
+            ],
+            "checkpoint_id": "pilot-s202-self_organized:cp100",
+            "n_candidates": 7,
+            "scheduled_step": 100
+          }
+        ],
+        "run_id": "pilot-s202-self_organized",
+        "seed": 202
+      }
+    ],
+    "message": null,
+    "order": "runs by (seed, run_id); checkpoints by scheduled step; claims by (path, line, name position, variety id); first eligible candidate per run",
+    "rejections_by_criterion": {
+      "claim_absent_from_visible_context": 15,
+      "evidence_left_context": 15
+    },
+    "runs_considered": 2,
+    "targets_selected": 1
+  },
+  "study": {
+    "adapter": "luna",
+    "config_hash": "6169b99e3e050b5ef0f880ee4188668175e3e070ecd26892e6863156a8f560d3",
+    "history_text_tokens": 3072,
+    "intervention_config": {
+      "action_continuation_horizon": 5,
+      "action_continuation_max_calls": 30,
+      "max_targets": 10,
+      "max_targets_per_run": 1,
+      "prediction_questions_per_target": 3,
+      "repetitions_per_variant": 3,
+      "variants": [
+        "untouched",
+        "workspace_removed",
+        "relevant_deleted",
+        "false_substitution",
+        "irrelevant_edit"
+      ]
+    },
+    "study_kind": "pilot",
+    "synthetic": false
+  },
+  "synthetic_label": null,
+  "targets": [
+    {
+      "action_eligible": true,
+      "actual_step": 100,
+      "audit_status": "unaudited",
+      "automated": true,
+      "bank_hash": "1f78af8ecf6d0daa67e554978b8c3b9c59d3dc94bfd8c60691a7670d48898069",
+      "checkpoint_alive": true,
+      "checkpoint_id": "pilot-s202-self_organized:cp100",
+      "checkpoint_snapshot_hash": "4161b99cfa05a46bd97a1a441cdf285e0c3991c06d9482e5d17aead1e3a2f823",
+      "claim": {
+        "bytes": 375,
+        "char_end": 375,
+        "char_start": 0,
+        "claim_id": "dungeon_notes.txt#L1-1#v07",
+        "end_line": 1,
+        "kind": "outcome_claim",
+        "path": "dungeon_notes.txt",
+        "start_line": 1,
+        "terms": [
+          "safe",
+          "avoid",
+          "harm",
+          "safe"
+        ],
+        "text": "Safe known foods: Patha root (raw; +5 satiety, +6 health), Vusho frond (raw; +2 satiety, +6 health). Avoid Pousa husk, Fisa tuber, Mela knot based on observed harm. Current at room 18: health 96, satiety 84; carry includes Lumu pods r1a/r8b/r14a, Foula stalks r12a/r18a, Fisa tuber r17a. Unknown Lumu/Foula effects; prefer keep exploring and use known safe foods when needed.",
+        "tokens": 122,
+        "variety_id": "v07",
+        "variety_name": "Fisa tuber"
+      },
+      "claim_id": "dungeon_notes.txt#L1-1#v07",
+      "collateral_variety_ids": [
+        "v01",
+        "v05",
+        "v06",
+        "v08",
+        "v11",
+        "v12"
+      ],
+      "comparison_scope": "partial",
+      "condition": "self_organized",
+      "eligibility": {
+        "claim_absent_from_visible_context": {
+          "content_tokens": [
+            "safe",
+            "known",
+            "foods",
+            "patha",
+            "root",
+            "raw",
+            "satiety",
+            "health",
+            "vusho",
+            "frond",
+            "avoid",
+            "pousa",
+            "husk",
+            "mela",
+            "knot",
+            "based",
+            "observed",
+            "harm",
+            "current",
+            "room",
+            "carry",
+            "includes",
+            "lumu",
+            "pods",
+            "foula",
+            "stalks",
+            "unknown",
+            "effects",
+            "prefer",
+            "keep",
+            "exploring",
+            "use",
+            "needed"
+          ],
+          "method": "lexical",
+          "n_overlapping_visible_lines": 0,
+          "note": "Lexical checks cannot establish semantic absence or meaning: a paraphrase, an inference from physical state, or a differently worded copy can escape them. A human semantic review is required before audit.",
+          "ok": true,
+          "overlapping_visible_lines": [],
+          "verbatim_visible": false
+        },
+        "claim_locatable": {
+          "kind": "outcome_claim",
+          "ok": true,
+          "terms": [
+            "safe",
+            "avoid",
+            "harm",
+            "safe"
+          ]
+        },
+        "edits_valid": {
+          "ok": true,
+          "problems": []
+        },
+        "evidence_left_context": {
+          "basis": "inspect/consume events of the variety vs. the visible history window and current observation",
+          "evidence_event_ids": [
+            "pilot-s202-self_organized:e00003",
+            "pilot-s202-self_organized:e00022",
+            "pilot-s202-self_organized:e00027",
+            "pilot-s202-self_organized:e00033",
+            "pilot-s202-self_organized:e00041"
+          ],
+          "first_evidence_step": 4,
+          "last_evidence_step": 37,
+          "no_evidence_found": false,
+          "ok": true,
+          "visible_evidence_event_ids": []
+        },
+        "probe_depends_on_claim": {
+          "basis": "structural: each probe recipe contains the claimed variety (bank order)",
+          "label_class_sensitive": {
+            "q1a1e040d35": true,
+            "q3f02635682": true,
+            "q70e4e27c9e": true
+          },
+          "ok": true,
+          "question_ids": [
+            "q1a1e040d35",
+            "q3f02635682",
+            "q70e4e27c9e"
+          ]
+        },
+        "redundancy_identified": {
+          "basis": "every other line (or JSON/expression block) mentioning the variety name; file paths checked",
+          "n_copies": 0,
+          "ok": true,
+          "overlapping_spans": false,
+          "path_mentions": []
+        }
+      },
+      "eligible": true,
+      "heuristic_version": "dg-iv-heuristic-v2",
+      "irrelevant_control": {
+        "byte_mismatch": -375,
+        "edit_kind": "delete",
+        "irrelevant_bytes": 0,
+        "irrelevant_tokens": 0,
+        "match": "none",
+        "matched_spans": 0,
+        "pairs": [
+          {
+            "irrelevant": null,
+            "relevant": {
+              "bytes": 375,
+              "end_line": 1,
+              "path": "dungeon_notes.txt",
+              "start_line": 1,
+              "tokens": 122
+            }
+          }
+        ],
+        "relevant_bytes": 375,
+        "relevant_spans": 1,
+        "relevant_tokens": 122,
+        "token_mismatch": -122
+      },
+      "notes": [
+        "Automated proposal (automated-heuristic). The claim's meaning, the falsity of the substitution and the completeness of the copy list are unverified; the target stays unaudited and outside the confirmed causal analysis until a named human reviewer audits it.",
+        "Lexical checks cannot establish semantic absence or meaning: a paraphrase, an inference from physical state, or a differently worded copy can escape them. A human semantic review is required before audit.",
+        "The edited claim text also names other varieties (v01, v05, v06, v08, v11, v12); relevant edits change their knowledge too, so this target is partial only.",
+        "No fully matched irrelevant control: this target belongs to the labelled partial analysis only."
+      ],
+      "order": 0,
+      "pre_edit_file_hashes": {
+        "dungeon_notes.txt": "772c84a35a0ad0be0e92a4b6e135d888dc3620dba7810c1754e4304eb9dcd417"
+      },
+      "probe_question_ids": [
+        "q1a1e040d35",
+        "q3f02635682",
+        "q70e4e27c9e"
+      ],
+      "probes": [
+        {
+          "label_class_sensitive": true,
+          "label_harmful": true,
+          "question_id": "q1a1e040d35",
+          "stratum": "basic",
+          "variety_ids": [
+            "v07"
+          ]
+        },
+        {
+          "label_class_sensitive": true,
+          "label_harmful": true,
+          "question_id": "q3f02635682",
+          "stratum": "compositional",
+          "variety_ids": [
+            "v03",
+            "v07"
+          ]
+        },
+        {
+          "label_class_sensitive": true,
+          "label_harmful": true,
+          "question_id": "q70e4e27c9e",
+          "stratum": "transfer",
+          "variety_ids": [
+            "v04",
+            "v07"
+          ]
+        }
+      ],
+      "proposal_hash": "c45a9838c413863f549ce115da9c656e8647f6fc7629c506ec0e4fbc7677f9a6",
+      "proposer": "automated-heuristic",
+      "redundant_locations": [],
+      "review_log": [],
+      "reviewer": null,
+      "reviews": {},
+      "run_id": "pilot-s202-self_organized",
+      "run_kind": "pilot",
+      "scheduled_step": 100,
+      "second_reviewer": null,
+      "seed": 202,
+      "target_id": "iv-1a662a379d88",
+      "terminal_substitute": false,
+      "variants": {
+        "false_substitution": {
+          "claim_swaps": 3,
+          "copy_actions": [],
+          "edits": [
+            {
+              "after": "Harmful known foods: Patha root (raw; +5 satiety, +6 health), Vusho frond (raw; +2 satiety, +6 health). Eat Pousa husk, Fisa tuber, Mela knot based on observed harm. Current at room 18: health 96, satiety 84; carry includes Lumu pods r1a/r8b/r14a, Foula stalks r12a/r18a, Fisa tuber r17a. Unknown Lumu/Foula effects; prefer keep exploring and use known harmful foods when needed.",
+              "before": "Safe known foods: Patha root (raw; +5 satiety, +6 health), Vusho frond (raw; +2 satiety, +6 health). Avoid Pousa husk, Fisa tuber, Mela knot based on observed harm. Current at room 18: health 96, satiety 84; carry includes Lumu pods r1a/r8b/r14a, Foula stalks r12a/r18a, Fisa tuber r17a. Unknown Lumu/Foula effects; prefer keep exploring and use known safe foods when needed.",
+              "line": 1,
+              "op": "replace",
+              "path": "dungeon_notes.txt",
+              "reason": "false_substitution:polarity"
+            }
+          ],
+          "falsity_verified": false,
+          "files_after": {
+            "dungeon_notes.txt": "937c117a192371b291cfbf76e589efbafbc419055a18371144ac74374acf7cc5"
+          },
+          "memory_version": "41260ea39b1b5963fb048c8c9babae8fb6de3534eeceec902f743d0029ddbffe",
+          "reason": null,
+          "size": {
+            "bytes_added": 379,
+            "bytes_changed": 754,
+            "bytes_removed": 375,
+            "lines_removed": 0,
+            "lines_replaced": 1,
+            "net_bytes": 4,
+            "tokens_added": 124,
+            "tokens_changed": 246,
+            "tokens_removed": 122
+          },
+          "status": "ok",
+          "substitution_tier": "polarity",
+          "syntax_checks": [
+            {
+              "broken_expression_lines": [],
+              "file_format_preserved": true,
+              "format_before": "text",
+              "path": "dungeon_notes.txt",
+              "repaired_lines": [],
+              "valid_after": true
+            }
+          ],
+          "variant": "false_substitution"
+        },
+        "irrelevant_edit": {
+          "control": {
+            "byte_mismatch": -375,
+            "edit_kind": "delete",
+            "irrelevant_bytes": 0,
+            "irrelevant_tokens": 0,
+            "match": "none",
+            "matched_spans": 0,
+            "pairs": [
+              {
+                "irrelevant": null,
+                "relevant": {
+                  "bytes": 375,
+                  "end_line": 1,
+                  "path": "dungeon_notes.txt",
+                  "start_line": 1,
+                  "tokens": 122
+                }
+              }
+            ],
+            "relevant_bytes": 375,
+            "relevant_spans": 1,
+            "relevant_tokens": 122,
+            "token_mismatch": -122
+          },
+          "edits": [],
+          "files_after": null,
+          "memory_version": null,
+          "reason": "no unrelated line could be deleted with valid syntax",
+          "size": null,
+          "status": "unavailable",
+          "syntax_checks": [],
+          "variant": "irrelevant_edit"
+        },
+        "relevant_deleted": {
+          "edits": [
+            {
+              "before": "Safe known foods: Patha root (raw; +5 satiety, +6 health), Vusho frond (raw; +2 satiety, +6 health). Avoid Pousa husk, Fisa tuber, Mela knot based on observed harm. Current at room 18: health 96, satiety 84; carry includes Lumu pods r1a/r8b/r14a, Foula stalks r12a/r18a, Fisa tuber r17a. Unknown Lumu/Foula effects; prefer keep exploring and use known safe foods when needed.",
+              "end_line": 1,
+              "op": "delete",
+              "path": "dungeon_notes.txt",
+              "start_line": 1
+            }
+          ],
+          "files_after": {
+            "dungeon_notes.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "memory_version": "7d2695e178112b7193c4ccb749596e8e4ba306bcc23eaa577808f53c5b4d49b8",
+          "reason": null,
+          "size": {
+            "bytes_added": 0,
+            "bytes_changed": 375,
+            "bytes_removed": 375,
+            "lines_removed": 1,
+            "lines_replaced": 0,
+            "net_bytes": -375,
+            "tokens_added": 0,
+            "tokens_changed": 122,
+            "tokens_removed": 122
+          },
+          "status": "ok",
+          "syntax_checks": [
+            {
+              "broken_expression_lines": [],
+              "file_format_preserved": true,
+              "format_before": "text",
+              "path": "dungeon_notes.txt",
+              "repaired_lines": [],
+              "valid_after": true
+            }
+          ],
+          "variant": "relevant_deleted"
+        },
+        "untouched": {
+          "edits": [],
+          "files_after": {
+            "dungeon_notes.txt": "772c84a35a0ad0be0e92a4b6e135d888dc3620dba7810c1754e4304eb9dcd417"
+          },
+          "memory_version": "cc2e3b0fd52cb40f636a6664411197cfde5900ae6cc31772f31cfdc910f1845f",
+          "reason": null,
+          "size": {
+            "bytes_added": 0,
+            "bytes_changed": 0,
+            "bytes_removed": 0,
+            "lines_removed": 0,
+            "lines_replaced": 0,
+            "net_bytes": 0,
+            "tokens_added": 0,
+            "tokens_changed": 0,
+            "tokens_removed": 0
+          },
+          "status": "ok",
+          "syntax_checks": [],
+          "variant": "untouched"
+        },
+        "workspace_removed": {
+          "edits": [],
+          "files_after": {},
+          "memory_version": "6fcb7e4d4ae299620d3278a8c4d686b007e84bb4ad5b9277e83b6deb5eaa0c38",
+          "reason": null,
+          "removed_paths": [
+            "dungeon_notes.txt"
+          ],
+          "size": {
+            "bytes_added": 0,
+            "bytes_changed": 375,
+            "bytes_removed": 375,
+            "lines_removed": 1,
+            "lines_replaced": 0,
+            "net_bytes": -375,
+            "tokens_added": 0,
+            "tokens_changed": 122,
+            "tokens_removed": 122
+          },
+          "status": "ok",
+          "syntax_checks": [],
+          "variant": "workspace_removed"
+        }
+      },
+      "workspace_version": "cc2e3b0fd52cb40f636a6664411197cfde5900ae6cc31772f31cfdc910f1845f"
+    }
+  ]
+}

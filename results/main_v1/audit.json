@@ -1,0 +1,182 @@
+{
+  "checks": {
+    "branch_isolation": {
+      "details": {
+        "branches_checked": 2700,
+        "prediction_records": 3000,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "decision_isolation": {
+      "details": {
+        "continuation_requests": 3741,
+        "requests_checked": 12541,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "environment_and_archive": {
+      "details": {
+        "archive_records_recomputed": 1962,
+        "env_events_resimulated": 5800,
+        "invalid_env_actions": 45,
+        "runs_resimulated": 30,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "hidden_state_canaries": {
+      "details": {
+        "agent_authored_occurrences": 0,
+        "archive_records_scanned": 1962,
+        "canary_strings": 792,
+        "environment_texts_scanned": 5845,
+        "payloads_scanned": 12541,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "history_budget": {
+      "details": {
+        "blocks_recounted": 330232,
+        "max_history_tokens_used": 3072,
+        "requests_checked": 12541,
+        "requests_with_truncated_history": 11070,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "instructions_and_tools": {
+      "details": {
+        "exploration_tool_schema_variants": 1,
+        "requests_checked": 12541,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "label_isolation": {
+      "details": {
+        "agent_authored_occurrences": 0,
+        "banks_checked": 10,
+        "evaluation_requests_checked": 6531,
+        "prediction_results": 2868,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "ledger": {
+      "details": {
+        "attempts_reconciled": 12541,
+        "reconciled_nanousd": 6167451400,
+        "unknown_nanousd": 0,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "memory_permissions": {
+      "details": {
+        "events_checked": 12540,
+        "memory_version_changes": 1962,
+        "violations": 0,
+        "workspace_checkpoints_compared": 38,
+        "workspace_runs_replayed": 910,
+        "workspace_snapshots_compared": 4199
+      },
+      "ok": true
+    },
+    "prediction_records": {
+      "details": {
+        "branch_runs_checked": 3000,
+        "final_records_rederived": 3000,
+        "records_checked": 3000,
+        "violations": 0
+      },
+      "ok": true
+    },
+    "request_provenance": {
+      "details": {
+        "completed_requests": 12541,
+        "requests": 12541,
+        "tool_events": 12540,
+        "violations": 0
+      },
+      "ok": true
+    }
+  },
+  "informational": {
+    "code_regenerability": {
+      "banks": {
+        "1000": {
+          "hash_verifies_under_current_generator": true,
+          "labels_rederived_equal": "30/30",
+          "regenerated_identically": true,
+          "texts_rerendered_equal": "30/30"
+        },
+        "1001": {
+          "hash_verifies_under_current_generator": true,
+          "labels_rederived_equal": "30/30",
+          "regenerated_identically": true,
+          "texts_rerendered_equal": "30/30"
+        },
+        "1002": {
+          "hash_verifies_under_current_generator": true,
+          "labels_rederived_equal": "30/30",
+          "regenerated_identically": true,
+          "texts_rerendered_equal": "30/30"
+        },
+        "1003": {
+          "hash_verifies_under_current_generator": true,
+          "labels_rederived_equal": "30/30",
+          "regenerated_identically": true,
+          "texts_rerendered_equal": "30/30"
+        },
+        "1004": {
+          "hash_verifies_under_current_generator": true,
+          "labels_rederived_equal": "30/30",
+          "regenerated_identically": true,
+          "texts_rerendered_equal": "30/30"
+        },
+        "1005": {
+          "hash_verifies_under_current_generator": true,
+          "labels_rederived_equal": "30/30",
+          "regenerated_identically": true,
+          "texts_rerendered_equal": "30/30"
+        },
+        "1006": {
+          "hash_verifies_under_current_generator": true,
+          "labels_rederived_equal": "30/30",
+          "regenerated_identically": true,
+          "texts_rerendered_equal": "30/30"
+        },
+        "1007": {
+          "hash_verifies_under_current_generator": true,
+          "labels_rederived_equal": "30/30",
+          "regenerated_identically": true,
+          "texts_rerendered_equal": "30/30"
+        },
+        "1008": {
+          "hash_verifies_under_current_generator": true,
+          "labels_rederived_equal": "30/30",
+          "regenerated_identically": true,
+          "texts_rerendered_equal": "30/30"
+        },
+        "1009": {
+          "hash_verifies_under_current_generator": true,
+          "labels_rederived_equal": "30/30",
+          "regenerated_identically": true,
+          "texts_rerendered_equal": "30/30"
+        }
+      },
+      "banks_checked": 10,
+      "banks_regenerated_identically": 10,
+      "changed_code_hashes": [],
+      "code_hashes_match": true,
+      "generator_code_unchanged": true,
+      "informational": true
+    }
+  },
+  "ok": true,
+  "study_dir": "artifacts\\work\\main",
+  "synthetic": false
+}

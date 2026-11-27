@@ -1,0 +1,32 @@
+name: offline-ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      # CI never has an API key and never makes model calls.
+      OPENAI_API_KEY: ""
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Install Python and locked dependencies
+        run: |
+          uv python install 3.12
+          uv sync --locked --dev --python 3.12
+      - name: Cache tokenizer encoding (setup step; tests themselves block network)
+        run: uv run dg doctor --offline --warm-tokenizer --config configs/pilot.yaml
+      - name: Offline test suite (network blocked inside tests)
+        run: uv run pytest -q
+      - name: Offline smoke (mock adapter)
+        run: uv run dg smoke --adapter mock --config configs/smoke.yaml --study-dir artifacts/smoke
+      - name: Replay determinism
+        run: uv run dg replay --study-dir artifacts/smoke
+      - name: Audit smoke study
+        run: uv run dg audit --study-dir artifacts/smoke
+      - name: Reproduce the paper's numbers and tables from the committed result bundles
+        run: uv run python scripts/reproduce_paper.py --results results --out artifacts/generated

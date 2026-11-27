@@ -1,0 +1,35 @@
+{
+  "adapter": "luna",
+  "automated_suggestions": null,
+  "categories": [
+    "episodic_log",
+    "general_rule",
+    "uncertainty",
+    "counterexample",
+    "revision",
+    "executable_representation",
+    "incorrect_knowledge"
+  ],
+  "coding_status": "pending: no form has been filled; no agreement statistic exists",
+  "created_at": "2026-11-26T22:00:38Z",
+  "empty_snapshots_excluded": 0,
+  "item_sha256": {
+    "C001": "5570ee7d0a888952536604b33f0044ee87a37d2f7db73e6ad4df6e68239d2bb1",
+    "C002": "26a61bc0d168f92c23b3f9fb7dfd2d049e022b523363a8af8b28e6803af907e5",
+    "C003": "1f83a77ee8d91df2f0633219170a1c2c94cab970483207e388e67f3385ef7126"
+  },
+  "population_nonempty": 3,
+  "rng": {
+    "seed_parts": [
+      "memory-coding-sample",
+      "6169b99e3e050b5ef0f880ee4188668175e3e070ecd26892e6863156a8f560d3",
+      3
+    ],
+    "stream": "memory-coding-sample"
+  },
+  "sample_size": 3,
+  "sample_size_requested": 12,
+  "study_kind": "pilot",
+  "synthetic": false,
+  "unit": "self_organized checkpoint workspace snapshot (deduplicated per run and memory version)"
+}

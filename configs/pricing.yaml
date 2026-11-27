@@ -1,0 +1,34 @@
+# Token prices in USD per 1M tokens (Standard tier), with provenance.
+#
+# Values are quoted strings so they load as exact Decimals.  Recheck the source
+# page before any live execution and update checked_date when you do; the price
+# snapshot is hashed into the study manifest.
+#
+# Accounting rules (src/dungeon_gourmet/models/pricing.py):
+#   cost = uncached_input * input + cached_input * cached_input
+#        + cache_write * cache_write_30m + output * output
+# output_tokens already include reasoning tokens; reasoning is not added again.
+# Amounts are integer nano-USD, rounded up per response.
+models:
+  gpt-6-luna:
+    model: gpt-6-luna
+    checked_date: "2026-11-26"
+    source_url: https://developers.openai.com/api/docs/models/gpt-6-luna
+    input_per_mtok: "0.10"
+    cached_input_per_mtok: "0.01"
+    cache_write_30m_per_mtok: "0.125"
+    output_per_mtok: "0.50"
+
+  # SYNTHETIC ENTRY FOR OFFLINE ACCOUNTING ONLY.
+  # The mock adapter makes no provider request and incurs no charge.  These
+  # numbers copy the Luna rates so offline runs exercise the ledger, caps and
+  # reservation arithmetic with realistic magnitudes.  Costs computed with this
+  # entry are development artifacts and must never be reported as Luna spend.
+  mock:
+    model: mock
+    checked_date: "2026-11-26"
+    source_url: "synthetic:offline-accounting-only (copies gpt-6-luna rates; not a provider price)"
+    input_per_mtok: "0.10"
+    cached_input_per_mtok: "0.01"
+    cache_write_30m_per_mtok: "0.125"
+    output_per_mtok: "0.50"

@@ -1,0 +1,209 @@
+{
+  "adapter": "luna",
+  "code_hashes": {
+    "prompts": "66fc7bf97d5080dcb99c1299ce2786ea969f09eb9223f1d88e188cb3cc4e4a8d",
+    "src/agent": "d4e0e347825e190190c75c55a1fa1b7361d6354d0fa8e0a3fd355e3ffe4cffa0",
+    "src/analysis": "ad93074d13aa3f8f373e0781fd5023c1accf4c6ae3d8dac56781e685b5dae4cb",
+    "src/config.py": "98d48ae1e8274a43a55ac49a9b5c73e159c3de8d7728de45e03a674671bd9e01",
+    "src/env": "8e11c49eb9702ee15a9a5252541aea8e3ba3d4511e5739192ad3ebfc7dbaea77",
+    "src/evaluation": "ddcbd752433dd9de38f619210f69b27701ada6f02d70a4eb13b40df944cc7b55",
+    "src/interventions": "9c2ac37e8af32b40650cfc6275ad88b0e05e77ad1870defdc5ff7db95fb9a965",
+    "src/memory": "3587a2ef02839459a32c6ca677495e1549ed40666b0880ce38e1c884140bd7c6",
+    "src/models": "93dccd5cc756f5d59018c77fe9e43f2b1a2a5cdc0419ddf0cf2f86508b769366",
+    "src/protocol.py": "b506b56c4211f192d465562deb41fdaf864a71181ec2f246b664e7e82a249006",
+    "src/storage": "1b9642d5b4ad815bd64d855dae847110180461117d26d7904a505101eceab672",
+    "src/tokens.py": "fb7ef87f3d419808fe3304709c03abfafa7f312b2b02fcacb717c92eb2b02fec",
+    "src/tools": "e5472ca6fa7e265989921eec173f7b33f3013ae84b291b3b560783a56829955e",
+    "src/util.py": "8df0e3dc2b65aee556aa6b6504d775b9fea54cdc567e4d19aab706d71beab12d",
+    "tool_schemas": "8b6f95d2b9074fbba8016e13303d4d66b816230f5a50f30cd4a190a225c6cc3c",
+    "uv.lock": "bd12b19c6eee6dc1772153bafa32b251c2f8a249bad79a0c336b592a260ce725"
+  },
+  "config": {
+    "config": {
+      "context": {
+        "automatic_summary": false,
+        "history_text_tokens": 3072,
+        "history_tokenizer": "o200k_base",
+        "max_compute_result_text_tokens": 512,
+        "max_memory_result_text_tokens": 1000,
+        "max_request_input_tokens": 16384,
+        "max_requests_per_decision": 6
+      },
+      "evaluation": {
+        "allow_workspace_writes": false,
+        "allow_world_actions": false,
+        "candidate_pool_cap": 5000,
+        "design_strata": {
+          "basic": 10,
+          "compositional": 10,
+          "transfer": 10
+        },
+        "max_process_nodes": 4,
+        "max_requests_per_question": 6,
+        "prediction_repeats": 1,
+        "questions_per_world": 30,
+        "reference_health": 50,
+        "reference_satiety": 10
+      },
+      "interventions": {
+        "action_continuation_horizon": 5,
+        "action_continuation_max_calls": 30,
+        "max_targets": 10,
+        "max_targets_per_run": 1,
+        "prediction_questions_per_target": 3,
+        "repetitions_per_variant": 3,
+        "variants": [
+          "untouched",
+          "workspace_removed",
+          "relevant_deleted",
+          "false_substitution",
+          "irrelevant_edit"
+        ]
+      },
+      "limits": {
+        "concurrent_trajectories": 8,
+        "max_compute_operations": 10000,
+        "max_file_bytes": 131072,
+        "max_input_tokens_per_main_run": 3000000,
+        "max_model_requests_per_main_run": 600,
+        "max_output_tokens_per_main_run": 800000,
+        "max_request_attempts": 3,
+        "max_workspace_bytes": 1048576,
+        "max_workspace_files": 64,
+        "pilot_usd_cap": "5.00",
+        "preflight_usd_cap": "1.00",
+        "request_timeout_seconds": 90.0,
+        "study_usd_cap": "75.00"
+      },
+      "model": {
+        "api": "responses",
+        "cache_mode": "explicit_no_breakpoints",
+        "max_output_tokens": 2048,
+        "name": "gpt-6-luna",
+        "parallel_tool_calls": false,
+        "provider": "openai",
+        "reasoning_effort": "low",
+        "store": false,
+        "stream": false,
+        "tool_choice": "required"
+      },
+      "study": {
+        "checkpoints": [
+          50,
+          100,
+          200
+        ],
+        "conditions": [
+          "self_organized",
+          "raw_archive",
+          "no_memory"
+        ],
+        "main_horizon": 200,
+        "main_seeds": [
+          1000,
+          1001,
+          1002,
+          1003,
+          1004,
+          1005,
+          1006,
+          1007,
+          1008,
+          1009
+        ],
+        "pilot_checkpoints": [
+          50,
+          100
+        ],
+        "pilot_horizon": 100,
+        "pilot_seeds": [
+          101,
+          202
+        ],
+        "primary_checkpoint": 200,
+        "protocol_version": "dg-v1-draft",
+        "validation_seeds": [
+          9001,
+          9002,
+          9003,
+          9004,
+          9005
+        ]
+      },
+      "world": {
+        "action_satiety_cost": 1,
+        "boil_fuel": 1,
+        "boil_water": 1,
+        "carry_capacity_units": 6,
+        "fuel_init": 8,
+        "fuel_max": 20,
+        "health_init": 100,
+        "health_max": 100,
+        "items_first_room_per_class": 1,
+        "items_per_room": 2,
+        "move_satiety_cost": 5,
+        "ration_nutrition": 20,
+        "rations": 2,
+        "roast_fuel": 1,
+        "room_refill_fuel": 1,
+        "room_refill_water": 1,
+        "rooms_per_block": 8,
+        "safe_food_health_restore": 6,
+        "satiety_init": 60,
+        "satiety_max": 100,
+        "soak_water": 1,
+        "starvation_damage": 5,
+        "water_init": 8,
+        "water_max": 20
+      }
+    },
+    "config_hash": "6169b99e3e050b5ef0f880ee4188668175e3e070ecd26892e6863156a8f560d3",
+    "section_hashes": {
+      "context": "e1667c388383ef9e740801b6f77a3d6f06390b1bdd9c67e06c51c9c87d745b72",
+      "evaluation": "07948105a86d5c2396ac89c3732cf1ee3d09486eed5ecc60db7d40ecdd165e93",
+      "interventions": "37cef615e29639e9637df44cff57c71a8c02e65677ef1ac5f312f5324b9e61ee",
+      "limits": "e035e482c4cffb35db8b780bc0a3563488dc8202a7a39ee950ab87fb7aacb818",
+      "model": "09084f48ea18db63523e76a522d00ec6dbdb91a902a5ae788bab8a872abeb238",
+      "study": "29201187fb959f5182bfa0ef4f75df26ab93adf120dd24007742fe0150ed9edb",
+      "world": "b08269d922c8cf148630bfd4eef1488e389535138f73827789b7314eedc846c6"
+    }
+  },
+  "created_at": "2026-11-26T16:58:59Z",
+  "git": {
+    "commit": "a59b432a0f0a441e5ec8b8f31cb8bc97c829e546",
+    "dirty": false,
+    "dirty_files": []
+  },
+  "model": {
+    "request_params": {
+      "include": [
+        "reasoning.encrypted_content"
+      ],
+      "max_output_tokens": 2048,
+      "model": "gpt-6-luna",
+      "parallel_tool_calls": false,
+      "prompt_cache_options": {
+        "mode": "explicit"
+      },
+      "reasoning": {
+        "effort": "low"
+      },
+      "store": false,
+      "tool_choice": "required"
+    },
+    "requested": "gpt-6-luna"
+  },
+  "packages": {
+    "httpx": "0.28.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "openai": "3.60.0",
+    "pandas": "3.1.1",
+    "pydantic": "2.14.4",
+    "python": "3.12.16",
+    "tiktoken": "0.14.0"
+  },
+  "protocol": null,
+  "study_kind": "pilot",
+  "synthetic": false
+}

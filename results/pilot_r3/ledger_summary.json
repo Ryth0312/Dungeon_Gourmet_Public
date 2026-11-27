@@ -1,0 +1,121 @@
+{
+  "attempt_errors": {},
+  "attempts": 1512,
+  "by_cost_status": {
+    "reconciled": {
+      "attempts": 1512,
+      "nanousd": 740683400
+    }
+  },
+  "by_phase": {
+    "evaluation": {
+      "attempts": 838,
+      "charged_nanousd": 483886100,
+      "charged_usd": "0.483886"
+    },
+    "exploration": {
+      "attempts": 614,
+      "charged_nanousd": 241057400,
+      "charged_usd": "0.241057"
+    },
+    "no_experience": {
+      "attempts": 60,
+      "charged_nanousd": 15739900,
+      "charged_usd": "0.015740"
+    }
+  },
+  "cap_nanousd": 2500000000,
+  "cap_usd": "2.500000",
+  "charged_upper_bound_usd": "0.740683",
+  "ledger_status": {
+    "attempts": 1512,
+    "cap_nanousd": 2500000000,
+    "reconciled_nanousd": 740683400,
+    "reserved_nanousd": 0,
+    "unknown_nanousd": 0
+  },
+  "logical_requests_attempted": 1512,
+  "models_seen": {
+    "actual": {
+      "gpt-6-luna": 1512
+    },
+    "requested": {
+      "gpt-6-luna": 1512
+    }
+  },
+  "price": {
+    "cache_write_30m_per_mtok": "0.125",
+    "cached_input_per_mtok": "0.01",
+    "checked_date": "2026-11-26",
+    "input_per_mtok": "0.10",
+    "model": "gpt-6-luna",
+    "output_per_mtok": "0.50",
+    "source_url": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+  },
+  "price_model": "gpt-6-luna",
+  "reconciled_nanousd": 740683400,
+  "reconciled_usd": "0.740683",
+  "released_attempts": 0,
+  "reservation_nanousd": 2662400,
+  "reserved_open_nanousd": 0,
+  "reserved_open_usd": "0.000000",
+  "retries": 0,
+  "synthetic": false,
+  "timing": {
+    "collection_span_s": 417.45274209976196,
+    "provider_latency_s": {
+      "evaluation": {
+        "max": 8.21130510000512,
+        "mean": 2.1040979751797924,
+        "median": 1.2360453000292182,
+        "min": 0.5544901000102982,
+        "n": 838,
+        "p90": 4.758998160011833
+      },
+      "exploration": {
+        "max": 3.2375562000088394,
+        "mean": 0.882412582898288,
+        "median": 0.8104731000203174,
+        "min": 0.5437747999676503,
+        "n": 614,
+        "p90": 1.1603821900091136
+      },
+      "no_experience": {
+        "max": 4.5063417999772355,
+        "mean": 2.796155115001602,
+        "median": 3.124558249983238,
+        "min": 0.8547770000295714,
+        "n": 60,
+        "p90": 3.9423921599925964
+      }
+    },
+    "request_wall_s": {
+      "evaluation": {
+        "max": 8.221060752868652,
+        "mean": 2.1209215213120127,
+        "median": 1.2561678886413574,
+        "min": 0.560725212097168,
+        "n": 838,
+        "p90": 4.77006721496582
+      },
+      "exploration": {
+        "max": 3.264171838760376,
+        "mean": 0.8975928893695049,
+        "median": 0.82857346534729,
+        "min": 0.554734468460083,
+        "n": 614,
+        "p90": 1.1884491920471192
+      },
+      "no_experience": {
+        "max": 4.55342698097229,
+        "mean": 2.8080849409103394,
+        "median": 3.1300833225250244,
+        "min": 0.8606967926025391,
+        "n": 60,
+        "p90": 3.9555307626724248
+      }
+    }
+  },
+  "unknown_nanousd": 0,
+  "unknown_usd": "0.000000"
+}

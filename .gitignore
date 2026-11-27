@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets — never commit real credentials or provider continuation material
+.env
+.env.*
+!.env.example
+*.key
+
+# Study artifacts (SQLite databases, raw provider responses, encrypted reasoning,
+# memory blobs). Only small redacted examples under examples/ are tracked.
+artifacts/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+
+# Local tokenizer cache
+.cache/
+
+# pytest temporary directories
+.pytest_tmp/
+
+# LaTeX build products (paper/main.pdf is tracked)
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/build.log

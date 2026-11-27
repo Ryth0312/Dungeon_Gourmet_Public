@@ -1,0 +1,60 @@
+{
+  "collection_commit": "f5388571691f897eb79732374153c225a4152bec",
+  "config_hash": "1ff82cab9aada7cc7003e1f500a7d3752504bc70806cae79f3951eb57d7c8fc2",
+  "copied_files": {
+    "audit.json": "audit_at_collection_code.json",
+    "coding_export.json": "export.json",
+    "report.md": "report.md"
+  },
+  "counts": {
+    "events.jsonl.gz": 1321,
+    "interventions.csv": 0,
+    "memory_operations.csv": 375,
+    "prediction_annotations.jsonl.gz": 420,
+    "predictions.csv": 420,
+    "processing_history.csv": 600,
+    "question_banks.jsonl": 2,
+    "requests.jsonl.gz": 1321,
+    "runs.csv": 6,
+    "snapshot_manifests.jsonl": 18
+  },
+  "format": "dg-results-bundle/1",
+  "label": "pilot_r1",
+  "processing_history_reconstruction_mismatches": 0,
+  "protocol_hash": null,
+  "scrubbed_emails": 0,
+  "scrubbed_local_paths": 0,
+  "source": {
+    "attempts_by_status": {
+      "ok": {
+        "attempts": 1321,
+        "cost_nanousd": 611280600
+      }
+    },
+    "backup_integrity_check": "ok",
+    "backup_row_counts_match": true,
+    "backup_sqlite_sha256": "86de67ebe02442aa52386cf3d9e3a78c7e335a6b3558a48823aa509a9bca44db",
+    "collection_commit": "f5388571691f897eb79732374153c225a4152bec",
+    "collection_tree_dirty": true,
+    "export_code_dirty": false,
+    "export_commit": "16371a0ff6f82f01914e07a858d6cafef418920e",
+    "exporter": "scripts/build_bundles.py (dungeon_gourmet.analysis.bundle.build_bundle)",
+    "row_counts": {
+      "attempts": 1321,
+      "blobs": 4673,
+      "checkpoints": 18,
+      "ledger": 1,
+      "memory_versions": 200,
+      "records": 3065,
+      "requests": 1321,
+      "runs": 426,
+      "snapshots": 1831,
+      "tool_events": 1321
+    },
+    "source_sqlite_bytes": 119373824,
+    "source_sqlite_sha256": "783b4cfc26dee291fcd131e416efc5c9959784b048aaa4668b05aefcd041b5ac",
+    "source_unchanged_after_backup": true
+  },
+  "study_kind": "pilot",
+  "synthetic": false
+}

@@ -1,0 +1,73 @@
+# Dungeon Gourmet protocol configuration (dg-v1-draft).
+# Pilot and main collection use this same protocol; `dg pilot` uses
+# study.pilot_seeds/pilot_horizon/pilot_checkpoints and `dg run` uses
+# study.main_seeds/main_horizon/checkpoints. Unknown keys are rejected.
+# Numerical defaults are pilot starting points, not validated results.
+study:
+  protocol_version: dg-v1-draft
+  conditions: [self_organized, raw_archive, no_memory]
+  pilot_seeds: [101, 202]
+  main_seeds: [1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009]
+  validation_seeds: [9001, 9002, 9003, 9004, 9005]
+  main_horizon: 200
+  checkpoints: [50, 100, 200]
+  primary_checkpoint: 200
+  pilot_horizon: 100
+  pilot_checkpoints: [50, 100]
+
+model:
+  provider: openai
+  api: responses
+  name: gpt-6-luna
+  reasoning_effort: low
+  max_output_tokens: 2048
+  parallel_tool_calls: false
+  tool_choice: required
+  store: false
+  stream: false
+  cache_mode: explicit_no_breakpoints   # prompt_cache_options.mode=explicit, no breakpoints
+
+context:
+  history_text_tokens: 3072
+  history_tokenizer: o200k_base
+  max_request_input_tokens: 16384
+  max_requests_per_decision: 6
+  max_memory_result_text_tokens: 1000
+  max_compute_result_text_tokens: 512
+  automatic_summary: false
+
+limits:
+  max_model_requests_per_main_run: 600
+  max_input_tokens_per_main_run: 3000000
+  max_output_tokens_per_main_run: 800000
+  max_workspace_bytes: 1048576
+  max_workspace_files: 64
+  max_file_bytes: 131072
+  max_compute_operations: 10000
+  max_request_attempts: 3
+  request_timeout_seconds: 90
+  concurrent_trajectories: 8
+  preflight_usd_cap: "1.00"
+  pilot_usd_cap: "5.00"
+  study_usd_cap: "75.00"
+
+evaluation:
+  questions_per_world: 30
+  design_strata: {basic: 10, compositional: 10, transfer: 10}
+  prediction_repeats: 1
+  max_requests_per_question: 6   # pilot r1 revision: 3 left raw-archive questions unanswered
+  allow_world_actions: false
+  allow_workspace_writes: false
+  reference_health: 50
+  reference_satiety: 10
+  candidate_pool_cap: 5000
+  max_process_nodes: 4
+
+interventions:
+  max_targets: 10
+  max_targets_per_run: 1
+  prediction_questions_per_target: 3
+  repetitions_per_variant: 3
+  action_continuation_horizon: 5
+  action_continuation_max_calls: 30
+  variants: [untouched, workspace_removed, relevant_deleted, false_substitution, irrelevant_edit]
